@@ -1,0 +1,21 @@
+### Sample.Hangfire - Schedule 100 Jobs
+POST http://localhost:5125/schedule
+Content-Type: application/json
+
+###
+
+### Sample.Hangfire - Schedule 100 Jobs (HTTPS)
+POST https://localhost:5001/schedule
+Content-Type: application/json
+
+###
+
+### Sample.Hangfire - View Hangfire Dashboard
+GET http://localhost:5000/hangfire
+
+###
+
+### Sample.Hangfire - View Hangfire Dashboard (HTTPS)
+GET https://localhost:5001/hangfire
+
+###

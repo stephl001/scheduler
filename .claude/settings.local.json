@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet --version)",
+      "Bash(dotnet new sln -n Scheduler)",
+      "Bash(dotnet new webapi -n Sample.Hangfire -o Sample.Hangfire)",
+      "Bash(dotnet new webapi -n Sample.Channels -o Sample.Channels)",
+      "Bash(dotnet sln add Sample.Hangfire/Sample.Hangfire.csproj)",
+      "Bash(dotnet sln add Sample.Channels/Sample.Channels.csproj)",
+      "Bash(dotnet add package Hangfire.Core)",
+      "Bash(dotnet add package Hangfire.AspNetCore)",
+      "Bash(dotnet add package Hangfire.InMemory)",
+      "Bash(dotnet build Sample.Hangfire/Sample.Hangfire.csproj)",
+      "Bash(dotnet build Sample.Channels/Sample.Channels.csproj)",
+      "Bash(gh auth status)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
